@@ -1,0 +1,30 @@
+# Secrets
+.env
+.env.local
+
+# State (persistent runtime data — managed by k8s PVC in production)
+state/
+*.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+build/
+dist/
+*.egg-info/
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Logs
+*.log
+logs/

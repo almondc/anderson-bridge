@@ -1,0 +1,6 @@
+paho-mqtt>=1.6.1
+# Dependencies for andersen-ev (now bundled in src/)
+pycognito
+botocore
+gql[all]>=3.5.0
+requests-toolbelt
